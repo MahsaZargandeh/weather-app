@@ -66,7 +66,7 @@ function App() {
         </button>
 
         <h1 className="text-5xl font-bold text-center mb-8">
-          Weather Forecast
+          Weather App
         </h1>
 
         <div className="flex gap-2">
