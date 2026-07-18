@@ -1,16 +1,126 @@
-# React + Vite
+# 🌦 Weather App - React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive weather application built with React and API integration.
 
-Currently, two official plugins are available:
+This project displays real-time weather information using external API data with a clean user interface and responsive design.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Demo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🔗 Live Demo: Add your deployed link here
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Features
+
+✅ Search weather by city
+✅ Display current weather information
+✅ API data integration
+✅ Responsive design for all devices
+✅ Clean and modern UI
+✅ Dynamic weather updates
+✅ Reusable React components
+✅ User-friendly interface
+
+---
+
+## 🛠️ Technologies
+
+* React.js
+* Vite
+* JavaScript (ES6+)
+* Tailwind CSS
+* API Integration
+* Responsive Web Design
+* Git & GitHub
+
+---
+
+## 📂 Project Structure
+
+```text
+src
+│
+├── assets
+│
+├── components
+│   ├── SearchBar
+│   ├── WeatherCard
+│   └── Header
+│
+├── services
+│   └── API
+│
+├── App.jsx
+└── main.jsx
+```
+
+---
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone YOUR_REPOSITORY_LINK
+```
+
+Go to project folder:
+
+```bash
+cd weather-app
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the project:
+
+```bash
+npm run dev
+```
+
+---
+
+## 🔑 API Configuration
+
+This project uses a weather API to get live weather data.
+
+Create an API key and add it to your environment variables:
+
+```text
+VITE_WEATHER_API_KEY=your_api_key
+```
+
+---
+
+## 📚 Learning Goals
+
+Through this project I practiced:
+
+* Working with React components
+* Fetching data from APIs
+* Managing dynamic data
+* Creating responsive interfaces
+* Improving frontend architecture
+
+---
+
+## 👩‍💻 Author
+
+**Mahsa Zargandeh**
+
+Frontend Developer
+
+📧 Email:
+[m.zargandeh85@gmail.com](mailto:m.zargandeh85@gmail.com)
+
+💼 LinkedIn:
+https://www.linkedin.com/in/mahsa-zargandeh-99790436a/
+
+💻 GitHub:
+https://github.com/MahsaZargandeh
